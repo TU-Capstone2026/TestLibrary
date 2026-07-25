@@ -1,8 +1,10 @@
+
 import java.util.Scanner;
 import java.util.ArrayList;
 
-public class SearchBook{
-    public static void execute(ArrayList<Book> library, Scanner scanner){
+public class SearchBook {
+
+    public static void execute(ArrayList<Book> library, Scanner scanner) {
         int num;
         scanner.nextLine();
         System.out.println("=== 3. 도서검색 ===");
@@ -33,12 +35,10 @@ public class SearchBook{
                 break;
         }
     }
-    private static void FindById(ArrayList<Book> library, int id)
-    {
-        for(Book book: library)
-        {
-            if(book.id == id)
-            {
+
+    private static void FindById(ArrayList<Book> library, int id) {
+        for (Book book : library) {
+            if (book.id == id) {
                 print
             }
         }
