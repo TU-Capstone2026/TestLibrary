@@ -1,9 +1,11 @@
+
 import java.util.Scanner;
 import javax.print.attribute.standard.PrinterInfo;
 import java.util.ArrayList;
 
-public class SearchBook{
-    public static void execute(ArrayList<Book> library, Scanner scanner){
+public class SearchBook {
+
+    public static void execute(ArrayList<Book> library, Scanner scanner) {
         int num;
         String string;
         boolean isFind = false;
@@ -44,6 +46,7 @@ public class SearchBook{
         }
         return;
     }
+
     private static void FindById(ArrayList<Book> library, boolean isFind, int id)
     {
         for(Book book: library)
