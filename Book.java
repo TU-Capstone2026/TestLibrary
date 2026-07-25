@@ -1,8 +1,10 @@
+
 public class Book {
-    int id;                 
-    String title;           
-    String author;          
-    boolean isBorrowed;     
+
+    int id;
+    String title;
+    String author;
+    boolean isBorrowed;
 
     public Book(int id, String title, String author) {
         this.id = id;
