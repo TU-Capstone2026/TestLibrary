@@ -1,7 +1,9 @@
+
 import java.util.ArrayList;
 import java.util.Scanner;
 
 public class Main {
+
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         // 모든 파일에서 공유할 도서 리스트 생성
@@ -26,17 +28,31 @@ public class Main {
             System.out.println("0. 프로그램 종료");
             System.out.println("===============================");
             System.out.print("기능 선택: ");
-            
+
             int choice = scanner.nextInt();
 
             switch (choice) {
-                case 1: AddBook.execute(library, scanner); break;
-                case 2: PrintAllBooks.execute(library, scanner); break;
-                case 3: SearchBook.execute(library, scanner); break;
-                case 4: DeleteBook.execute(library, scanner); break;
-                case 5: BorrowBook.execute(library, scanner); break;
-                case 6: ReturnBook.execute(library, scanner); break;
-                case 7: UpdateBook.execute(library, scanner); break;
+                case 1:
+                    AddBook.execute(library, scanner);
+                    break;
+                case 2:
+                    PrintAllBooks.execute(library, scanner);
+                    break;
+                case 3:
+                    SearchBook.execute(library, scanner);
+                    break;
+                case 4:
+                    DeleteBook.execute(library, scanner);
+                    break;
+                case 5:
+                    BorrowBook.execute(library, scanner);
+                    break;
+                case 6:
+                    ReturnBook.execute(library, scanner);
+                    break;
+                case 7:
+                    UpdateBook.execute(library, scanner);
+                    break;
                 case 0:
                     System.out.println("프로그램을 종료합니다.");
                     isRunning = false;
